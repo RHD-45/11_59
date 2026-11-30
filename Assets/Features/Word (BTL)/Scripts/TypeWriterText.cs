@@ -368,7 +368,6 @@ public class TypeWriterText : MonoBehaviour
         totalWords = 0;
         totalChar = 0;
         currentPage = 1;
-        isKeyA = true;
 
         stressBar.SetStressValue(0f);
         progressBar.SetMaxWords(content.Length);
