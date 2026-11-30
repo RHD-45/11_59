@@ -2,6 +2,7 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.Events;
+using UnityEngine.UI;
 
 public class ChemistryManager : MonoBehaviour, IPointerClickHandler
 {
@@ -11,7 +12,10 @@ public class ChemistryManager : MonoBehaviour, IPointerClickHandler
     private const int TotalTasks = 3;
 
     [Header("Submit Event")]
-    [SerializeField] private UnityEvent<int> onSubmitTaskCount;
+    [SerializeField] public UnityEvent<int> onSubmitTaskCount;
+
+    [Header("Victory Settings")]
+    public CanvasGroup completionPanel;
 
     private ChemicalTube selectedSource;
     private ChemicalTube[] tubes;
@@ -25,6 +29,13 @@ public class ChemistryManager : MonoBehaviour, IPointerClickHandler
             Debug.LogWarning(
                 $"Expected {TotalTasks} tubes, found {tubes.Length}."
             );
+        }
+
+        if (completionPanel != null)
+        {
+            completionPanel.alpha = 0;
+            completionPanel.interactable = false;
+            completionPanel.blocksRaycasts = false;
         }
     }
 
@@ -117,6 +128,7 @@ public class ChemistryManager : MonoBehaviour, IPointerClickHandler
             $"Poured liquid from {source.name} to {destination.name}."
         );
 
+        SubmitCurrentState();
         Debug.Log(
             $"Current completed tasks: {GetCompletedTaskCount()}/{TotalTasks}"
         );
@@ -151,8 +163,33 @@ public class ChemistryManager : MonoBehaviour, IPointerClickHandler
             $"Submitted Chemistry Lab: {completedTasks}/{TotalTasks} tasks completed."
         );
 
+        if (completedTasks == 3) PlayVictoryAnimation();
+
         // Gửi số task hiện tại sang phần xử lý API sau này.
         onSubmitTaskCount?.Invoke(completedTasks);
+    }
+
+    private void PlayVictoryAnimation()
+    {
+        // if (completionPanel != null)
+        // {
+        //     completionPanel.interactable = true;
+        //     completionPanel.blocksRaycasts = true;
+
+        //     float timer = 0f;
+
+        //     while (timer < fadeDuration)
+        //     {
+        //         timer += Time.deltaTime;
+
+        //         completionPanel.alpha =
+        //             Mathf.Clamp01(timer / fadeDuration);
+
+        //         yield return null;
+        //     }
+
+            completionPanel.alpha = 1f;
+        // }
     }
     public void ResetCurrentState()
 {

@@ -26,6 +26,8 @@ public class WireDraw : MonoBehaviour,
     private bool isDrawing = false;
     private bool isConnected = false;
 
+    public event Action<int> OnWireConnected;
+
     private Vector2 lastPoint;
     public void OnPointerDown(PointerEventData eventData)
     {   if (isConnected ||
@@ -150,6 +152,7 @@ public class WireDraw : MonoBehaviour,
             }
 
             Debug.Log("Correct! Wire connected.");
+            OnWireConnected?.Invoke(ledIndex);
         }
         else
         {

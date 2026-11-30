@@ -219,7 +219,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 251, y: -39.739}
+  m_AnchoredPosition: {x: 571, y: -39.739}
   m_SizeDelta: {x: 90, y: 220}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6803645196874515069
@@ -465,8 +465,8 @@ RectTransform:
   m_GameObject: {fileID: 1572507798159063973}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 1.57, y: 1.57, z: 1.57}
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 5283796187198497701}
   - {fileID: 2718444369118321393}
@@ -474,7 +474,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -295.145, y: -39.739}
+  m_AnchoredPosition: {x: -142, y: -54}
   m_SizeDelta: {x: 90, y: 220}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &782690228424732208
@@ -1239,8 +1239,8 @@ RectTransform:
   m_GameObject: {fileID: 5292579649315536099}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 1.57, y: 1.57, z: 1.57}
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 210343045000945581}
   - {fileID: 1846507880015426585}
@@ -1248,7 +1248,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 81, y: -38}
+  m_AnchoredPosition: {x: 234.14502, y: -52.260986}
   m_SizeDelta: {x: 90, y: 220}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6015662849658719509
@@ -1482,8 +1482,8 @@ RectTransform:
   m_GameObject: {fileID: 5892679784245425293}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 1.57, y: 1.57, z: 1.57}
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 1920371579085857062}
   - {fileID: 699320983865029798}
@@ -1491,7 +1491,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -109, y: -41}
+  m_AnchoredPosition: {x: 44.14502, y: -55.260986}
   m_SizeDelta: {x: 90, y: 220}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &610406598033711759
@@ -1952,7 +1952,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChemistryManager
   requiredLayersToComplete: 3
-  totalTubes: 4
+  onSubmitTaskCount:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &6564657598127390861
 GameObject:
   m_ObjectHideFlags: 0
@@ -3060,7 +3062,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6774470931894398135, guid: e59bf03e97e0cbf47b30007089b1492d, type: 3}
       propertyPath: m_Name
-      value: WindowFrame_Chemistry
+      value: Chemistry
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

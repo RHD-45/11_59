@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Threading.Tasks;
 using UnityEngine;
 
 public class AssignmentTracker : MonoBehaviour
@@ -21,9 +22,13 @@ public class AssignmentTracker : MonoBehaviour
 
     public bool TryCompleteTask(int id, int taskIndex)
     {
-        if (!assignments.TryGetValue(id, out AssignmentState currentAssignment)) return false;
+        if (!assignments.TryGetValue(id, out AssignmentState currentAssignment)){
+            Debug.Log("no value gotten");
+            return false;
+        }
         
         bool taskCompleted =  currentAssignment.TryCompleteTask(taskIndex);
+        Debug.Log($"Task completed = {taskCompleted}");
         if (!taskCompleted) return false;
 
         OnTaskCompleted?.Invoke(id, taskIndex);
