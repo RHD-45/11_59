@@ -16,8 +16,6 @@ public class WireDraw : MonoBehaviour,
 
     public float lineWidth = 6f;
 
-    private WireCollision collisionChecker;
-
     private List<GameObject> wireParts =
         new List<GameObject>();
 
@@ -26,16 +24,8 @@ public class WireDraw : MonoBehaviour,
 
     private bool isDrawing = false;
     private bool isConnected = false;
-    private bool isInvalid = false;
 
     private Vector2 lastPoint;
-
-    void Start()
-    {
-        collisionChecker =
-            wiresParent.GetComponent<WireCollision>();
-    }
-
     public void OnPointerDown(PointerEventData eventData)
     {   if (isConnected ||
     (puzzleManager != null && puzzleManager.IsCompleted))
@@ -44,7 +34,6 @@ public class WireDraw : MonoBehaviour,
             return;
 
         isDrawing = true;
-        isInvalid = false;
 
         points.Clear();
 
@@ -75,26 +64,10 @@ public class WireDraw : MonoBehaviour,
         if (Vector2.Distance(lastPoint, currentPoint) < 4f)
             return;
 
-        CheckNewSegment(lastPoint, currentPoint);
-
         DrawLine(lastPoint, currentPoint);
 
         lastPoint = currentPoint;
         points.Add(currentPoint);
-    }
-
-    void CheckNewSegment(Vector2 start, Vector2 end)
-    {
-        if (collisionChecker == null)
-            return;
-
-        if (collisionChecker.CheckCollision(
-            start, end, lineWidth + 2f))
-        {
-            isInvalid = true;
-
-            Debug.Log("Wire collision!");
-        }
     }
 
     void DrawLine(Vector2 start, Vector2 end)
@@ -151,7 +124,6 @@ public class WireDraw : MonoBehaviour,
 
         if (Vector2.Distance(lastPoint, endPoint) > 0.1f)
         {
-            CheckNewSegment(lastPoint, endPoint);
             DrawLine(lastPoint, endPoint);
             points.Add(endPoint);
         }
@@ -166,28 +138,23 @@ public class WireDraw : MonoBehaviour,
                 eventData.pressEventCamera
             );
 
-        if (correctTarget && !isInvalid)
-{
-    isConnected = true;
+        if (correctTarget)
+        {
+            isConnected = true;
 
-    collisionChecker.SaveWire(points);
+            // Turn on the corresponding LED.
+            if (puzzleManager != null)
+            {
+                puzzleManager.TurnOnLED(ledIndex);
+            }
 
-    // Bat LED tuong ung
-    if (puzzleManager != null)
-    {
-        puzzleManager.TurnOnLED(ledIndex);
-    }
-
-    Debug.Log("Correct! Wire saved.");
-}
+            Debug.Log("Correct! Wire connected.");
+        }
         else
         {
             ResetWire();
 
-            if (isInvalid)
-                Debug.Log("Wire touched another wire!");
-            else
-                Debug.Log("Wrong target!");
+            Debug.Log("Wrong target!");
         }
     }
 

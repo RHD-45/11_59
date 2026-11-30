@@ -1,0 +1,2251 @@
+fileFormatVersion: 2
+guid: b9fba51388953ce47b90a9c8d47341c0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1085298419934771124
+    second: Glossy Empty Glass Test Tube_0
+  - first:
+      213: -6585118603725212263
+    second: Glossy Empty Glass Test Tube_1
+  - first:
+      213: -235069588097533960
+    second: Glossy Empty Glass Test Tube_2
+  - first:
+      213: 735977539270485023
+    second: Glossy Empty Glass Test Tube_3
+  - first:
+      213: 6346667705624790780
+    second: Glossy Empty Glass Test Tube_4
+  - first:
+      213: -6593905200660176160
+    second: Glossy Empty Glass Test Tube_5
+  - first:
+      213: -6644261974463251785
+    second: Glossy Empty Glass Test Tube_6
+  - first:
+      213: -8880185833697509629
+    second: Glossy Empty Glass Test Tube_7
+  - first:
+      213: -4254216650172674046
+    second: Glossy Empty Glass Test Tube_8
+  - first:
+      213: 2679205706817031407
+    second: Glossy Empty Glass Test Tube_9
+  - first:
+      213: 4355271910346926157
+    second: Glossy Empty Glass Test Tube_10
+  - first:
+      213: -7824803384459013107
+    second: Glossy Empty Glass Test Tube_11
+  - first:
+      213: -5257477090014313912
+    second: Glossy Empty Glass Test Tube_12
+  - first:
+      213: -8021375615037721511
+    second: Glossy Empty Glass Test Tube_13
+  - first:
+      213: -8318637270960019314
+    second: Glossy Empty Glass Test Tube_14
+  - first:
+      213: 2240352917733272631
+    second: Glossy Empty Glass Test Tube_15
+  - first:
+      213: -6501895968292538918
+    second: Glossy Empty Glass Test Tube_16
+  - first:
+      213: -2936145188870243913
+    second: Glossy Empty Glass Test Tube_17
+  - first:
+      213: 6661442361014486531
+    second: Glossy Empty Glass Test Tube_18
+  - first:
+      213: 4312103126594318587
+    second: Glossy Empty Glass Test Tube_19
+  - first:
+      213: 5548476707821972313
+    second: Glossy Empty Glass Test Tube_20
+  - first:
+      213: 8296940714672319468
+    second: Glossy Empty Glass Test Tube_21
+  - first:
+      213: 547198269811282589
+    second: Glossy Empty Glass Test Tube_22
+  - first:
+      213: -5894254082589446889
+    second: Glossy Empty Glass Test Tube_23
+  - first:
+      213: 7322467190359808199
+    second: Glossy Empty Glass Test Tube_24
+  - first:
+      213: 3765686398021260082
+    second: Glossy Empty Glass Test Tube_25
+  - first:
+      213: -1121722195751521681
+    second: Glossy Empty Glass Test Tube_26
+  - first:
+      213: 6463689643190726504
+    second: Glossy Empty Glass Test Tube_27
+  - first:
+      213: 2588107247453911066
+    second: Glossy Empty Glass Test Tube_28
+  - first:
+      213: -7502607154811055242
+    second: Glossy Empty Glass Test Tube_29
+  - first:
+      213: 250467006163563086
+    second: Glossy Empty Glass Test Tube_30
+  - first:
+      213: 6896851227931324190
+    second: Glossy Empty Glass Test Tube_31
+  - first:
+      213: -3302432955928735941
+    second: Glossy Empty Glass Test Tube_32
+  - first:
+      213: 2558163279446238162
+    second: Glossy Empty Glass Test Tube_33
+  - first:
+      213: 8929350853495441001
+    second: Glossy Empty Glass Test Tube_34
+  - first:
+      213: 4470278589172979043
+    second: Glossy Empty Glass Test Tube_35
+  - first:
+      213: 1826844769754780967
+    second: Glossy Empty Glass Test Tube_36
+  - first:
+      213: -2455489569584098721
+    second: Glossy Empty Glass Test Tube_37
+  - first:
+      213: 2180278220319262808
+    second: Glossy Empty Glass Test Tube_38
+  - first:
+      213: 1689432902007667936
+    second: Glossy Empty Glass Test Tube_39
+  - first:
+      213: -8700743743459611438
+    second: Glossy Empty Glass Test Tube_40
+  - first:
+      213: 2546560102587538732
+    second: Glossy Empty Glass Test Tube_41
+  - first:
+      213: 3131080755851884341
+    second: Glossy Empty Glass Test Tube_42
+  - first:
+      213: 7596156879664980894
+    second: Glossy Empty Glass Test Tube_43
+  - first:
+      213: 4454360059126266930
+    second: Glossy Empty Glass Test Tube_44
+  - first:
+      213: 4487407641276075629
+    second: Glossy Empty Glass Test Tube_45
+  - first:
+      213: -6867435709562603091
+    second: Glossy Empty Glass Test Tube_46
+  - first:
+      213: -1572383208017301131
+    second: Glossy Empty Glass Test Tube_47
+  - first:
+      213: -1863665484327985620
+    second: Glossy Empty Glass Test Tube_48
+  - first:
+      213: -5746050631444478077
+    second: Glossy Empty Glass Test Tube_49
+  - first:
+      213: -3815683428742423902
+    second: Glossy Empty Glass Test Tube_50
+  - first:
+      213: 7390366757975510173
+    second: Glossy Empty Glass Test Tube_51
+  - first:
+      213: 1067238545483031157
+    second: Glossy Empty Glass Test Tube_52
+  - first:
+      213: -362240992408755319
+    second: Glossy Empty Glass Test Tube_53
+  - first:
+      213: 2250701006141269955
+    second: Glossy Empty Glass Test Tube_54
+  - first:
+      213: 6354553993759331642
+    second: Glossy Empty Glass Test Tube_55
+  - first:
+      213: 1373943868261151358
+    second: Glossy Empty Glass Test Tube_56
+  - first:
+      213: 5270803353001430469
+    second: Glossy Empty Glass Test Tube_57
+  - first:
+      213: -6706434074600963154
+    second: Glossy Empty Glass Test Tube_58
+  - first:
+      213: -1725891361580419533
+    second: Glossy Empty Glass Test Tube_59
+  - first:
+      213: 1485176016865942396
+    second: Glossy Empty Glass Test Tube_60
+  - first:
+      213: -811227668076999337
+    second: Glossy Empty Glass Test Tube_61
+  - first:
+      213: 2322069369055983762
+    second: Glossy Empty Glass Test Tube_62
+  - first:
+      213: -7660465629571564071
+    second: Glossy Empty Glass Test Tube_63
+  - first:
+      213: -2515870544355620786
+    second: Glossy Empty Glass Test Tube_64
+  - first:
+      213: 8648007153266382341
+    second: Glossy Empty Glass Test Tube_65
+  - first:
+      213: -765807633715506745
+    second: Glossy Empty Glass Test Tube_66
+  - first:
+      213: -322230996638116797
+    second: Glossy Empty Glass Test Tube_67
+  - first:
+      213: -4290787529158826194
+    second: Glossy Empty Glass Test Tube_68
+  - first:
+      213: -3461650331485556794
+    second: Glossy Empty Glass Test Tube_69
+  - first:
+      213: 8128288893253396221
+    second: Glossy Empty Glass Test Tube_70
+  - first:
+      213: 6111333030679201228
+    second: Glossy Empty Glass Test Tube_71
+  - first:
+      213: 8275067870835605562
+    second: Glossy Empty Glass Test Tube_72
+  - first:
+      213: 2951590156059777543
+    second: Glossy Empty Glass Test Tube_73
+  - first:
+      213: -1797143276316246629
+    second: Glossy Empty Glass Test Tube_74
+  - first:
+      213: -1698179425877681246
+    second: Glossy Empty Glass Test Tube_75
+  - first:
+      213: -8309626988280354348
+    second: Glossy Empty Glass Test Tube_76
+  - first:
+      213: -5247674908967441171
+    second: Glossy Empty Glass Test Tube_77
+  - first:
+      213: 179004732183877139
+    second: Glossy Empty Glass Test Tube_78
+  - first:
+      213: -3180665223735241162
+    second: Glossy Empty Glass Test Tube_79
+  - first:
+      213: 6039353997733970805
+    second: Glossy Empty Glass Test Tube_80
+  - first:
+      213: 4686819630393300064
+    second: Glossy Empty Glass Test Tube_81
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_0
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 1815
+        width: 76
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48ce7456de30f0f0800000000000000
+      internalID: -1085298419934771124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_1
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1924
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9957425f485fc94a0800000000000000
+      internalID: -6585118603725212263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_2
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 1909
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f7f2ff747ddcbcf0800000000000000
+      internalID: -235069588097533960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_3
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 1844
+        width: 76
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1422ee2ca7b63a00800000000000000
+      internalID: 735977539270485023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_4
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 1829
+        width: 138
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf68535f6a4e31850800000000000000
+      internalID: 6346667705624790780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_5
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 1835
+        width: 38
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e2ac00f72ebd74a0800000000000000
+      internalID: -6593905200660176160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_6
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 1878
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba7b71efe6dac3a0800000000000000
+      internalID: -6644261974463251785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_7
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 1865
+        width: 44
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ff003980e33c480800000000000000
+      internalID: -8880185833697509629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_8
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 1881
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200d7e81f7cf5f4c0800000000000000
+      internalID: -4254216650172674046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_9
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 1861
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec470335637e2520800000000000000
+      internalID: 2679205706817031407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_10
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 1778
+        width: 46
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d48277c2ab8017c30800000000000000
+      internalID: 4355271910346926157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_11
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1794
+        width: 35
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d04db0887c6b86390800000000000000
+      internalID: -7824803384459013107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_12
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1813
+        width: 46
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84241f22170b907b0800000000000000
+      internalID: -5257477090014313912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_13
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 1835
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95432bf80695ea090800000000000000
+      internalID: -8021375615037721511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_14
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 1833
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e886a11e9734e8c80800000000000000
+      internalID: -8318637270960019314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_15
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1815
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c6009db15571f10800000000000000
+      internalID: 2240352917733272631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_16
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 1828
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5f06bb010a4c5a0800000000000000
+      internalID: -6501895968292538918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_17
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 1813
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9ba60d187b047d0800000000000000
+      internalID: -2936145188870243913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_18
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 1772
+        width: 61
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30602049882327c50800000000000000
+      internalID: 6661442361014486531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_19
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 1802
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0718772faa7db30800000000000000
+      internalID: 4312103126594318587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_20
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 1813
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95be14e2b26200d40800000000000000
+      internalID: 5548476707821972313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_21
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1813
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cebe484fe97a42370800000000000000
+      internalID: 8296940714672319468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_22
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1813
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d925fcd5de9089700800000000000000
+      internalID: 547198269811282589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_23
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 1813
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d2c571427633ea0800000000000000
+      internalID: -5894254082589446889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_24
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 1813
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c859d01d11ae9560800000000000000
+      internalID: 7322467190359808199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_25
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 1821
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 233d399d3d7624430800000000000000
+      internalID: 3765686398021260082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_26
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 1811
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f623f892b97de60f0800000000000000
+      internalID: -1121722195751521681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_27
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 1804
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f21c00c73a3b950800000000000000
+      internalID: 6463689643190726504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 809
+        height: 1816
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18ba1544ddcae320800000000000000
+      internalID: 2588107247453911066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_29
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 1756
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673de201b8261e790800000000000000
+      internalID: -7502607154811055242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_30
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1789
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e42b5524a66d97300800000000000000
+      internalID: 250467006163563086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_31
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 1797
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f209596a986bf50800000000000000
+      internalID: 6896851227931324190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_32
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1800
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f035f39b66b22d0800000000000000
+      internalID: -3302432955928735941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_33
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 1789
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d367dce2fb608320800000000000000
+      internalID: 2558163279446238162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_34
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 1804
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9664d61aa4d6beb70800000000000000
+      internalID: 8929350853495441001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_35
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 1780
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36590ba31be990e30800000000000000
+      internalID: 4470278589172979043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_36
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 1779
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725930993a14a5910800000000000000
+      internalID: 1826844769754780967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_37
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 1702
+        width: 58
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5253470f395cedd0800000000000000
+      internalID: -2455489569584098721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_38
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 1776
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85886a16d77e14e10800000000000000
+      internalID: 2180278220319262808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_39
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 1785
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec360cf542127710800000000000000
+      internalID: 1689432902007667936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_40
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1732
+        width: 48
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dc2361f9afb04780800000000000000
+      internalID: -8700743743459611438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_41
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 1756
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d99e9cbe2375320800000000000000
+      internalID: 2546560102587538732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_42
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 1754
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 537fc97bb55d37b20800000000000000
+      internalID: 3131080755851884341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_43
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1702
+        width: 15
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9322969f68fa6960800000000000000
+      internalID: 7596156879664980894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_44
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 1596
+        width: 70
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23cb8e1afd011dd30800000000000000
+      internalID: 4454360059126266930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_45
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 1626
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e42a47979764e30800000000000000
+      internalID: 4487407641276075629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_46
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1562
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da930bd7b97f1b0a0800000000000000
+      internalID: -6867435709562603091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_47
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 1556
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571f65b9dc5cd2ae0800000000000000
+      internalID: -1572383208017301131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_48
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1464
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e597abd1ee226e0800000000000000
+      internalID: -1863665484327985620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_49
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 1452
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 387c753056de140b0800000000000000
+      internalID: -5746050631444478077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_50
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1445
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa967e4328fb0bc0800000000000000
+      internalID: -3815683428742423902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_51
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 1315
+        width: 28
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c4cf8196bdf8660800000000000000
+      internalID: 7390366757975510173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_52
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1251
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 572ee1a7dc79fce00800000000000000
+      internalID: 1067238545483031157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_53
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1235
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98324649cbf09faf0800000000000000
+      internalID: -362240992408755319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_54
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 844
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c72aaee3a81c3f10800000000000000
+      internalID: 2250701006141269955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_55
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 804
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3590108039ef2850800000000000000
+      internalID: 6354553993759331642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_56
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 759
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7238013baa311310800000000000000
+      internalID: 1373943868261151358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_57
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 694
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd869049b7a52940800000000000000
+      internalID: 5270803353001430469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_58
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 691
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea385d9cdb5fde2a0800000000000000
+      internalID: -6706434074600963154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_59
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 647
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 336751863f66c08e0800000000000000
+      internalID: -1725891361580419533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_60
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 648
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b5932f7b76c9410800000000000000
+      internalID: 1485176016865942396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_61
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 555
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d4d44ebb0fdb4f0800000000000000
+      internalID: -811227668076999337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_62
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 482
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298b56ec9c5a93020800000000000000
+      internalID: 2322069369055983762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_63
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 470
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd3c47c81f80b590800000000000000
+      internalID: -7660465629571564071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_64
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 466
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4880dec115d51dd0800000000000000
+      internalID: -2515870544355620786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_65
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 378
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 506da71dfa4e30870800000000000000
+      internalID: 8648007153266382341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_66
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 340
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c1da1ab30e4f55f0800000000000000
+      internalID: -765807633715506745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_67
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 351
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 344d3c5ad94378bf0800000000000000
+      internalID: -322230996638116797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_68
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 295
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e27efcdc97f0474c0800000000000000
+      internalID: -4290787529158826194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_69
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 258
+        width: 54
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cfa0373d5fb5ffc0800000000000000
+      internalID: -3461650331485556794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_70
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 320
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df62f12deab7dc070800000000000000
+      internalID: 8128288893253396221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_71
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 300
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc5cebd1301dfc450800000000000000
+      internalID: 6111333030679201228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_72
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 274
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a308765a262f6d270800000000000000
+      internalID: 8275067870835605562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_73
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 280
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70a9b76db9726f820800000000000000
+      internalID: 2951590156059777543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_74
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 262
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d30bc36b34f07e0800000000000000
+      internalID: -1797143276316246629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_75
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 248
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ab1fab3fcade68e0800000000000000
+      internalID: -1698179425877681246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_76
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 226
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d9ec8bc7464eac80800000000000000
+      internalID: -8309626988280354348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_77
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 178
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dece34249738c27b0800000000000000
+      internalID: -5247674908967441171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_78
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 171
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3161fe20bd3fb7200800000000000000
+      internalID: 179004732183877139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_79
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 149
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63692d5b4d10cd3d0800000000000000
+      internalID: -3180665223735241162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_80
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 133
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 573c4cb867810d350800000000000000
+      internalID: 6039353997733970805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Empty Glass Test Tube_81
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 47
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0649beb3f9dea0140800000000000000
+      internalID: 4686819630393300064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Glossy Empty Glass Test Tube_0: -1085298419934771124
+      Glossy Empty Glass Test Tube_1: -6585118603725212263
+      Glossy Empty Glass Test Tube_10: 4355271910346926157
+      Glossy Empty Glass Test Tube_11: -7824803384459013107
+      Glossy Empty Glass Test Tube_12: -5257477090014313912
+      Glossy Empty Glass Test Tube_13: -8021375615037721511
+      Glossy Empty Glass Test Tube_14: -8318637270960019314
+      Glossy Empty Glass Test Tube_15: 2240352917733272631
+      Glossy Empty Glass Test Tube_16: -6501895968292538918
+      Glossy Empty Glass Test Tube_17: -2936145188870243913
+      Glossy Empty Glass Test Tube_18: 6661442361014486531
+      Glossy Empty Glass Test Tube_19: 4312103126594318587
+      Glossy Empty Glass Test Tube_2: -235069588097533960
+      Glossy Empty Glass Test Tube_20: 5548476707821972313
+      Glossy Empty Glass Test Tube_21: 8296940714672319468
+      Glossy Empty Glass Test Tube_22: 547198269811282589
+      Glossy Empty Glass Test Tube_23: -5894254082589446889
+      Glossy Empty Glass Test Tube_24: 7322467190359808199
+      Glossy Empty Glass Test Tube_25: 3765686398021260082
+      Glossy Empty Glass Test Tube_26: -1121722195751521681
+      Glossy Empty Glass Test Tube_27: 6463689643190726504
+      Glossy Empty Glass Test Tube_28: 2588107247453911066
+      Glossy Empty Glass Test Tube_29: -7502607154811055242
+      Glossy Empty Glass Test Tube_3: 735977539270485023
+      Glossy Empty Glass Test Tube_30: 250467006163563086
+      Glossy Empty Glass Test Tube_31: 6896851227931324190
+      Glossy Empty Glass Test Tube_32: -3302432955928735941
+      Glossy Empty Glass Test Tube_33: 2558163279446238162
+      Glossy Empty Glass Test Tube_34: 8929350853495441001
+      Glossy Empty Glass Test Tube_35: 4470278589172979043
+      Glossy Empty Glass Test Tube_36: 1826844769754780967
+      Glossy Empty Glass Test Tube_37: -2455489569584098721
+      Glossy Empty Glass Test Tube_38: 2180278220319262808
+      Glossy Empty Glass Test Tube_39: 1689432902007667936
+      Glossy Empty Glass Test Tube_4: 6346667705624790780
+      Glossy Empty Glass Test Tube_40: -8700743743459611438
+      Glossy Empty Glass Test Tube_41: 2546560102587538732
+      Glossy Empty Glass Test Tube_42: 3131080755851884341
+      Glossy Empty Glass Test Tube_43: 7596156879664980894
+      Glossy Empty Glass Test Tube_44: 4454360059126266930
+      Glossy Empty Glass Test Tube_45: 4487407641276075629
+      Glossy Empty Glass Test Tube_46: -6867435709562603091
+      Glossy Empty Glass Test Tube_47: -1572383208017301131
+      Glossy Empty Glass Test Tube_48: -1863665484327985620
+      Glossy Empty Glass Test Tube_49: -5746050631444478077
+      Glossy Empty Glass Test Tube_5: -6593905200660176160
+      Glossy Empty Glass Test Tube_50: -3815683428742423902
+      Glossy Empty Glass Test Tube_51: 7390366757975510173
+      Glossy Empty Glass Test Tube_52: 1067238545483031157
+      Glossy Empty Glass Test Tube_53: -362240992408755319
+      Glossy Empty Glass Test Tube_54: 2250701006141269955
+      Glossy Empty Glass Test Tube_55: 6354553993759331642
+      Glossy Empty Glass Test Tube_56: 1373943868261151358
+      Glossy Empty Glass Test Tube_57: 5270803353001430469
+      Glossy Empty Glass Test Tube_58: -6706434074600963154
+      Glossy Empty Glass Test Tube_59: -1725891361580419533
+      Glossy Empty Glass Test Tube_6: -6644261974463251785
+      Glossy Empty Glass Test Tube_60: 1485176016865942396
+      Glossy Empty Glass Test Tube_61: -811227668076999337
+      Glossy Empty Glass Test Tube_62: 2322069369055983762
+      Glossy Empty Glass Test Tube_63: -7660465629571564071
+      Glossy Empty Glass Test Tube_64: -2515870544355620786
+      Glossy Empty Glass Test Tube_65: 8648007153266382341
+      Glossy Empty Glass Test Tube_66: -765807633715506745
+      Glossy Empty Glass Test Tube_67: -322230996638116797
+      Glossy Empty Glass Test Tube_68: -4290787529158826194
+      Glossy Empty Glass Test Tube_69: -3461650331485556794
+      Glossy Empty Glass Test Tube_7: -8880185833697509629
+      Glossy Empty Glass Test Tube_70: 8128288893253396221
+      Glossy Empty Glass Test Tube_71: 6111333030679201228
+      Glossy Empty Glass Test Tube_72: 8275067870835605562
+      Glossy Empty Glass Test Tube_73: 2951590156059777543
+      Glossy Empty Glass Test Tube_74: -1797143276316246629
+      Glossy Empty Glass Test Tube_75: -1698179425877681246
+      Glossy Empty Glass Test Tube_76: -8309626988280354348
+      Glossy Empty Glass Test Tube_77: -5247674908967441171
+      Glossy Empty Glass Test Tube_78: 179004732183877139
+      Glossy Empty Glass Test Tube_79: -3180665223735241162
+      Glossy Empty Glass Test Tube_8: -4254216650172674046
+      Glossy Empty Glass Test Tube_80: 6039353997733970805
+      Glossy Empty Glass Test Tube_81: 4686819630393300064
+      Glossy Empty Glass Test Tube_9: 2679205706817031407
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
