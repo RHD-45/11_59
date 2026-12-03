@@ -1999,6 +1999,22 @@ PrefabInstance:
       propertyPath: m_Name
       value: taskbarImage (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 8794775126954229866, guid: aa2e5f58a74d7ec4faa1f4555c500f92, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -6152000189291585680, guid: c9c01e1e3678b2447ae2c4a727977f43, type: 3}
+    - target: {fileID: 8794775126954229866, guid: aa2e5f58a74d7ec4faa1f4555c500f92, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8794775126954229866, guid: aa2e5f58a74d7ec4faa1f4555c500f92, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8794775126954229866, guid: aa2e5f58a74d7ec4faa1f4555c500f92, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2094,6 +2110,22 @@ PrefabInstance:
       propertyPath: 'taskbarsIcons.Array.data[1]'
       value: 
       objectReference: {fileID: 1801189091}
+    - target: {fileID: 2401950137393452921, guid: 3c302abc738083e49a6c5ddcb8ebe831, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -3085460941916627713, guid: 5bef36043c259aa49accd74a0d1c60e1, type: 3}
+    - target: {fileID: 2401950137393452921, guid: 3c302abc738083e49a6c5ddcb8ebe831, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2401950137393452921, guid: 3c302abc738083e49a6c5ddcb8ebe831, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2401950137393452921, guid: 3c302abc738083e49a6c5ddcb8ebe831, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4470820335818302628, guid: 3c302abc738083e49a6c5ddcb8ebe831, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
