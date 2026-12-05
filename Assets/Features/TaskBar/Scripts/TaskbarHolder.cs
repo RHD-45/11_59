@@ -56,8 +56,11 @@ public class TaskbarHolder : MonoBehaviour
         _activeTweens.Clear();
     }
 
-    private void AddTaskbars(Transform windowTrans)
+    public void AddTaskbars(Transform windowTrans)
     {
+        // Chặn trùng nếu cửa sổ đã có icon trên Taskbar rồi
+        if (windowTrans == null || taskbars.Contains(windowTrans)) return;
+
         Transform newIcon = Instantiate(iconPrefabs, FatherPrefabs);
 
         // 1. Lấy Sprite từ Header/Icon của cửa sổ gán vào Image của icon trên Taskbar
