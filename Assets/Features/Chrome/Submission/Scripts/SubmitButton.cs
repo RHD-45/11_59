@@ -38,7 +38,6 @@ public class SubmitButton : MonoBehaviour
 
         // Kiểm tra BTL đã gõ xong 100% chưa
         bool isBTLFinished = btlText != null && btlText.GetBTLProgress() >= 0.999f;
-        Debug.Log($"BTL Progress: {btlText.GetBTLProgress() * 100f}%");
         if (!isBTLFinished)
         {
             return false;

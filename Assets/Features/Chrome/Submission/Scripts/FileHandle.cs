@@ -34,7 +34,8 @@ public class FileHandle : MonoBehaviour
     {
         if (fileButton != null)
         {
-            fileButton.interactable = CanOpenSubmitBox();
+            bool canInteract = GameManager.Instance != null && GameManager.Instance.CanPlayerInteract;
+            fileButton.interactable = isDone || canInteract;
         }
     }
 
@@ -64,7 +65,16 @@ public class FileHandle : MonoBehaviour
     {
         if (!CanOpenSubmitBox())
         {
-            Debug.LogWarning("Chưa hoàn thành BTL!");
+            Debug.Log("Chưa hoàn thành BTL!");
+            EventBroker.onToastRequested?.Invoke(
+                new ToastData(
+                    ToastType.Assignment, // hoặc ToastType phù hợp với enum ToastType của bạn
+                    "Thông báo",
+                    "Chưa hoàn thành BTL nên chưa thể nộp bài.",
+                    3f,
+                    true
+                )
+            );
             return;
         }
 
