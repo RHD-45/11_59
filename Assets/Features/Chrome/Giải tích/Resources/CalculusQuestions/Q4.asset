@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: Q4
   m_EditorClassIdentifier: Assembly-CSharp::CalculusQuestionData
   questionId: 4
-  equationSprite: {fileID: -4178046375966092550, guid: 8525e13234336884ea5fec333f79d52a, type: 3}
+  equationSprite: {fileID: 21300000, guid: 8525e13234336884ea5fec333f79d52a, type: 3}
   answer: 4

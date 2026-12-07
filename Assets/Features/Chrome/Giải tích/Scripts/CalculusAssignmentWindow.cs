@@ -20,6 +20,9 @@ public class CalculusAssignmentWindow : AssignmentWindow
             return;
         }
 
+        if (questionCard == null)
+            questionCard = GetComponentInChildren<CalculusQuestionCard>(true);
+
         currentTaskIndex = 0;
         questionCard.Initialize(HandleAnswerEvaluated);
         questionCard.ShowQuestion(PickNextQuestion(null));

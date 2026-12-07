@@ -1,5 +1,4 @@
 using System;
-using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
@@ -11,20 +10,26 @@ public class CalculusQuestionCard : MonoBehaviour
     [SerializeField] private Image equationImage;
 
     [Header("Options")]
-    [SerializeField] private ToggleGroup toggleGroup;
     [SerializeField] private CalculusOptionView[] optionViews = new CalculusOptionView[4];
+
+    [Header("Submit / Next Button")]
+    [SerializeField] private Button actionButton;
+    [SerializeField] private TMP_Text actionButtonText;
+    [SerializeField] private string selectLabel = "Chọn";
+    [SerializeField] private string nextLabel = "Tiếp";
+    [SerializeField] private string completedLabel = "Hoàn thành";
 
     [Header("Feedback")]
     [SerializeField] private TMP_Text statusText; // Optional: có thể để None nếu không dùng
-    [SerializeField] private float feedbackDelay = 1.0f;
 
     private static readonly string[] Prefixes = { "a.", "b.", "c.", "d." };
 
     private CalculusQuestionData currentData;
     private string[] currentOptions;
     private int correctOptionIndex = -1;
-    private bool isTransitioning = false;
-    private bool pendingWasCorrect = false;
+    private int selectedIndex = -1;
+    private bool hasChecked = false;
+    private bool lastAnswerCorrect = false;
     private bool isCompletedAll = false;
 
     private Action<bool> onAnswerEvaluated; // true = đúng, false = sai
@@ -35,44 +40,108 @@ public class CalculusQuestionCard : MonoBehaviour
     {
         onAnswerEvaluated = answerEvaluatedCallback;
         isCompletedAll = false;
+
+        if (actionButtonText == null && actionButton != null)
+            actionButtonText = actionButton.GetComponentInChildren<TMP_Text>(true);
     }
 
     public void ShowQuestion(CalculusQuestionData data)
     {
-        StopAllCoroutines();
         isCompletedAll = false;
         BindQuestion(data);
     }
 
     public void ShowCompletedState()
     {
-        StopAllCoroutines();
         isCompletedAll = true;
-        isTransitioning = false;
+        hasChecked = true;
 
         foreach (var view in optionViews)
-            view.SetInteractable(false);
+        {
+            if (view != null)
+                view.SetInteractable(false);
+        }
+
+        if (actionButton != null)
+            actionButton.interactable = false;
+
+        SetActionButtonLabel(completedLabel);
 
         if (statusText != null)
             statusText.text = "Đã hoàn thành!";
     }
 
-    private void OnDisable()
+    public void SelectOption(int index)
     {
-        // Nếu người chơi minimize cửa sổ đúng lúc đang chờ 1s feedback -> hoàn tất chuyển câu ngay
-        if (isTransitioning && !isCompletedAll)
+        if (isCompletedAll || hasChecked) return;
+        if (index < 0 || index >= optionViews.Length) return;
+
+        selectedIndex = index;
+
+        for (int i = 0; i < optionViews.Length; i++)
         {
-            StopAllCoroutines();
-            bool result = pendingWasCorrect;
-            isTransitioning = false;
-            onAnswerEvaluated?.Invoke(result);
+            if (optionViews[i] != null)
+            {
+                optionViews[i].SetSelected(i == selectedIndex);
+                optionViews[i].ClearFeedback();
+            }
+        }
+
+        if (actionButton != null)
+            actionButton.interactable = true;
+
+        if (statusText != null)
+            statusText.text = "";
+    }
+
+    // Gắn hàm này vào Submit Button -> On Click () trong Inspector
+    public void OnActionButtonClicked()
+    {
+        if (isCompletedAll) return;
+
+        if (!hasChecked)
+        {
+            if (selectedIndex < 0) return;
+
+            hasChecked = true;
+            lastAnswerCorrect = (selectedIndex == correctOptionIndex);
+
+            foreach (var view in optionViews)
+            {
+                if (view != null)
+                    view.SetInteractable(false);
+            }
+
+            if (lastAnswerCorrect)
+            {
+                optionViews[selectedIndex].ShowFeedback(true);
+            }
+            else
+            {
+                optionViews[selectedIndex].ShowFeedback(false);
+                if (correctOptionIndex >= 0 && correctOptionIndex < optionViews.Length)
+                    optionViews[correctOptionIndex].ShowFeedback(true);
+            }
+
+            if (statusText != null)
+                statusText.text = lastAnswerCorrect ? "Chính xác!" : "Sai rồi!";
+
+            SetActionButtonLabel(nextLabel);
+            if (actionButton != null)
+                actionButton.interactable = true;
+        }
+        else
+        {
+            onAnswerEvaluated?.Invoke(lastAnswerCorrect);
         }
     }
 
     private void BindQuestion(CalculusQuestionData data)
     {
         currentData = data;
-        isTransitioning = false;
+        selectedIndex = -1;
+        hasChecked = false;
+        lastAnswerCorrect = false;
 
         if (equationImage != null)
         {
@@ -84,22 +153,31 @@ public class CalculusQuestionCard : MonoBehaviour
 
         GenerateOptions(data.answer, out currentOptions, out correctOptionIndex);
 
-        toggleGroup.allowSwitchOff = true;
-        toggleGroup.SetAllTogglesOff(false);
-
         for (int i = 0; i < optionViews.Length; i++)
         {
+            if (optionViews[i] == null) continue;
             optionViews[i].gameObject.SetActive(true);
-            optionViews[i].Setup(i, Prefixes[i], currentOptions[i], toggleGroup, HandleOptionSelected);
+            optionViews[i].Setup(i, Prefixes[i], currentOptions[i], this);
         }
 
-        if (statusText != null) statusText.text = "";
+        SetActionButtonLabel(selectLabel);
+        if (actionButton != null)
+            actionButton.interactable = false;
+
+        if (statusText != null)
+            statusText.text = "";
     }
 
     private void GenerateOptions(string rawAnswer, out string[] generatedOptions, out int correctIndex)
     {
         int optionCount = optionViews.Length;
         generatedOptions = new string[optionCount];
+
+        if (optionCount == 0)
+        {
+            correctIndex = -1;
+            return;
+        }
 
         string correctAnswer = string.IsNullOrWhiteSpace(rawAnswer) ? "0" : rawAnswer.Trim();
         HashSet<string> usedValues = new HashSet<string> { correctAnswer };
@@ -123,30 +201,9 @@ public class CalculusQuestionCard : MonoBehaviour
         }
     }
 
-    private void HandleOptionSelected(int index)
+    private void SetActionButtonLabel(string label)
     {
-        if (isCompletedAll || isTransitioning) return;
-
-        bool isCorrect = (index == correctOptionIndex);
-        StartCoroutine(FeedbackThenNextCoroutine(index, isCorrect));
-    }
-
-    private IEnumerator FeedbackThenNextCoroutine(int selectedIndex, bool isCorrect)
-    {
-        isTransitioning = true;
-        pendingWasCorrect = isCorrect;
-
-        foreach (var view in optionViews)
-            view.SetInteractable(false);
-
-        optionViews[selectedIndex].ShowFeedback(isCorrect);
-
-        if (statusText != null)
-            statusText.text = isCorrect ? "Chính xác!" : "Sai rồi!";
-
-        yield return new WaitForSeconds(feedbackDelay);
-
-        isTransitioning = false;
-        onAnswerEvaluated?.Invoke(isCorrect);
+        if (actionButtonText != null)
+            actionButtonText.text = label;
     }
 }

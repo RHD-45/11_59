@@ -1,14 +1,14 @@
-using System;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
 public class CalculusOptionView : MonoBehaviour
 {
-    [SerializeField] private Toggle toggle;
+    [Header("Option UI")]
+    [SerializeField] private Button optionButton;
+    [SerializeField] private GameObject checkDot;
     [SerializeField] private TMP_Text prefixText;
     [SerializeField] private TMP_Text optionText;
-    [SerializeField] private Image formulaImage;
     [SerializeField] private Image feedbackIcon;
 
     [Header("Feedback Sprites")]
@@ -16,32 +16,33 @@ public class CalculusOptionView : MonoBehaviour
     [SerializeField] private Sprite wrongSprite;
 
     private int optionIndex;
-    private Action<int> onSelected;
+    private CalculusQuestionCard ownerCard;
 
-    public void Setup(int index, string prefix, string optionLabel, ToggleGroup group, Action<int> selectCallback)
+    public void Setup(int index, string prefix, string optionLabel, CalculusQuestionCard card)
     {
         optionIndex = index;
-        onSelected = selectCallback;
+        ownerCard = card;
 
         if (prefixText != null) prefixText.text = prefix;
         if (optionText != null) optionText.text = optionLabel;
 
-        toggle.onValueChanged.RemoveAllListeners();
-        toggle.toggleTransition = Toggle.ToggleTransition.None;
-        toggle.group = group;
-        toggle.SetIsOnWithoutNotify(false);
-        toggle.interactable = true;
-        SetCheckDotAlpha(false);
-        toggle.onValueChanged.AddListener(HandleToggleChanged);
-
+        SetSelected(false);
+        SetInteractable(true);
         ClearFeedback();
     }
 
-    private void HandleToggleChanged(bool isOn)
+    // Gắn hàm này vào Button -> On Click () trong Inspector của từng Option
+    public void OnOptionClicked()
     {
-        SetCheckDotAlpha(isOn);
-        if (isOn)
-            onSelected?.Invoke(optionIndex);
+        Debug.Log("clicked");
+        if (ownerCard != null)
+            ownerCard.SelectOption(optionIndex);
+    }
+
+    public void SetSelected(bool selected)
+    {
+        if (checkDot != null)
+            checkDot.SetActive(selected);
     }
 
     public void ShowFeedback(bool isCorrect)
@@ -60,19 +61,7 @@ public class CalculusOptionView : MonoBehaviour
 
     public void SetInteractable(bool interactable)
     {
-        toggle.interactable = interactable;
-    }
-
-    private void SetCheckDotAlpha(bool visible)
-    {
-        if (toggle != null && toggle.graphic != null)
-            toggle.graphic.canvasRenderer.SetAlpha(visible ? 1f : 0f);
-    }
-
-    public void ResetSelection()
-    {
-        toggle.SetIsOnWithoutNotify(false);
-        SetCheckDotAlpha(false);
-        ClearFeedback();
+        if (optionButton != null)
+            optionButton.interactable = interactable;
     }
 }
