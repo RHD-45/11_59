@@ -14,6 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AssignmentDefinition
   type: 1
   displayName: Chem
-  tasks: []
+  tasks:
+  - taskName: 
+    score: 0
+  - taskName: 
+    score: 0
   prefab: {fileID: 7842879798092097031, guid: 9e3d5494f60d28043b8c5a34a1ebc60f, type: 3}
-  rewardForCompletionOrder: 140000001e00000032000000i
+  rewardForCompletionOrder: 1400000050000000i

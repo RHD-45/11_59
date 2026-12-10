@@ -16,6 +16,7 @@ public class ChemistryAssignmentWindow : AssignmentWindow
 
     private void HandleTubesCompleted(int numTubes)
     {
+        Debug.Log($"{numTubes} sent to window");
         int taskIndex = -1;
         if (numTubes == 1) taskIndex = 0;       // INDEX 0: LÀM ĐƯỢC 1 ỐNG
         else if (numTubes == 3) taskIndex = 1;  // INDEX 1: XONG HẾT ỐNG

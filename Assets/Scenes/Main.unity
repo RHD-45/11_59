@@ -423,6 +423,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e96284894278ee74096ac46b99039e9f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AssignmentTracker
+  reminderInterval: 5
 --- !u!1 &275752393
 GameObject:
   m_ObjectHideFlags: 0
@@ -1708,6 +1709,8 @@ MonoBehaviour:
   tracker: {fileID: 209078512}
   taskList:
   - {fileID: 11400000, guid: a688cb0363595c647b0adc8dd905cba3, type: 2}
+  - {fileID: 11400000, guid: 3d7be7cd316de354f8e0f62b4c104d85, type: 2}
+  - {fileID: 11400000, guid: 980beced445576e42ac1fdf21bebc957, type: 2}
   minTimeBetweenSpawn: 3
   maxRandomDelay: 1
 --- !u!1 &1327935556
@@ -2183,7 +2186,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 165ba6c6b3e05ea46a4fd5cc0dd6178c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Timer
-  TimeLimit: 60
+  TimeLimit: 120
 --- !u!4 &1833682116
 Transform:
   m_ObjectHideFlags: 0

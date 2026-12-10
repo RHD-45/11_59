@@ -131,7 +131,7 @@ public class GameManager : Singleton<GameManager>
         // - tắt timer? ---- OK ----
         timer.StopTimer();
         spawner.StopRun();
-
+        tracker.StopAllReminders();
         
     }
 
