@@ -1562,7 +1562,6 @@ MonoBehaviour:
   onSubmitTaskCount:
     m_PersistentCalls:
       m_Calls: []
-  circuitBoard: {fileID: 0}
   completionPanel: {fileID: 4287285174924977057}
 --- !u!1 &4806663962059894553
 GameObject:
@@ -1937,7 +1936,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 4686819630393300064, guid: 30bccecde9453954a9af369f2a7c5d96, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
