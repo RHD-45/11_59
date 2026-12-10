@@ -1799,6 +1799,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Taskbar
       objectReference: {fileID: 0}
+    - target: {fileID: 1333516772765444857, guid: 3c302abc738083e49a6c5ddcb8ebe831, type: 3}
+      propertyPath: windowManager
+      value: 
+      objectReference: {fileID: 540578875}
+    - target: {fileID: 1333516772765444857, guid: 3c302abc738083e49a6c5ddcb8ebe831, type: 3}
+      propertyPath: assignmentSpawner
+      value: 
+      objectReference: {fileID: 1288312357}
     - target: {fileID: 4470820335818302628, guid: 3c302abc738083e49a6c5ddcb8ebe831, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
