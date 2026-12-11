@@ -1,30 +1,66 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 public class SubmitButton : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    [SerializeField] private AssignmentTracker assignmentTracker;
+    [SerializeField] private TypeWriterText btlText;
     [SerializeField] private UploadingBarHandle uploadingBarHandle;
-    void Start()
+    [SerializeField] private Button submitButton;
+
+    private void Awake()
     {
-        if(assignmentTracker == null)
+        if (submitButton == null)
         {
-            assignmentTracker = GameObject.Find("AssignmentTracker").GetComponent<AssignmentTracker>();
+            submitButton = GetComponent<Button>();
+        }
+
+        // Tự động lấy TypeWriterText từ BTL trong GameManager nếu chưa kéo vào Inspector
+        if (btlText == null && GameManager.Instance != null && GameManager.Instance.BTL != null)
+        {
+            btlText = GameManager.Instance.BTL.GetComponent<TypeWriterText>();
         }
     }
 
-    // Update is called once per frame
-    void Update()
+    private void Update()
     {
-        
+        if (submitButton != null)
+        {
+            submitButton.interactable = CanSubmit();
+        }
+    }
+
+    public bool CanSubmit()
+    {
+        if (GameManager.Instance == null || !GameManager.Instance.CanPlayerInteract)
+        {
+            return false;
+        }
+
+        // Kiểm tra BTL đã gõ xong 100% chưa
+        bool isBTLFinished = btlText != null && btlText.GetBTLProgress() >= 0.999f;
+        if (!isBTLFinished)
+        {
+            return false;
+        }
+
+        // Kiểm tra thanh upload (nếu có dùng)
+        if (uploadingBarHandle != null && !uploadingBarHandle.IsCompleted())
+        {
+            return false;
+        }
+
+        return true;
     }
 
     public void OnFileButtonClicked()
     {
-        if (uploadingBarHandle.IsCompleted())
+        if (!CanSubmit())
         {
-           // ddienef phan hoan thanh game
-           Debug.Log("Hoan thanh game");
+            Debug.LogWarning("Chưa hoàn thành BTL!");
+            return;
         }
+
+        Debug.Log("Hoàn thành game - Nộp BTL thành công");
+        GameManager.Instance.ChangeState(GameState.Submitting);
     }
 }
